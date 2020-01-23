@@ -46,5 +46,6 @@ As Values could be a lot of nulls and different same objects.
 * Value putIfAbsent(key, value) - Puts the value into the HashMap if the key not exists in the HashMap.
 * Value getOrDefault(key, defaulValue) - Returns value, if there are matches of key, in other case returns default.
 
-> * - Entry<K, V> - special object implemented of the the java.util.Map.Entry interface, easy way ty accsess to key + value pair. 
-> ** - || is used for showing other signature of method
+> Here '*' - Entry<K, V> - special object implemented of the the java.util.Map.Entry interface, easy way ty accsess to key + value pair. 
+
+> '**' - || is used for showing other signature of method

@@ -1,4 +1,4 @@
-**# HashMap**
+# HashMap
 
 ![Maps interface dependency](https://gist.github.com/SoftMikle/a6f77a57e0a30c218996d2ee8de3aced/raw/3e097b40d9fb77b54d9fe32dee0be363eccbad64/collections.png)
 

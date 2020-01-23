@@ -49,3 +49,25 @@ As Values could be a lot of nulls and different same objects.
 > Here '*' - Entry<K, V> - special object implemented of the the java.util.Map.Entry interface, easy way ty accsess to key + value pair. 
 
 > '**' - || is used for showing other signature of method
+
+## Some axamples of code
+
+`       double objectMass = 100;
+
+        Planet mercury = new Planet("Mercury", 3.303e+23, 2.4397e6);
+        Planet venus = new Planet("Venus", 4.869e+24, 6.0518e6);
+        Planet earth = new Planet("Earth", 5.976e+24, 6.37814e6);
+
+        Map<Integer, Planet> planets = new HashMap<>();
+        planets.put(0, mercury);
+        planets.put(2,venus);
+        planets.put(4,earth);
+
+        Planet planet = new Planet();
+
+        PlanetReporter planetReporter = new PlanetReporter();
+
+        for (int i = 2; i < 5; i += 2) {
+            planet = planets.get(i);
+            planetReporter.reportGravityStatus(planet, objectMass);
+        }`

@@ -44,7 +44,7 @@ As Values could be a lot of nulls and different same objects.
 * boolean remove(key) ||** remove(key, value) - Removes pair key-value by key or by kay and value comparing.
 * boolean replace(key, newValue) ||** replace(key, oldValue, newValue) - Replaces value by key or by kay and old value.
 * Value putIfAbsent(key, value) - Puts the value into the HashMap if the key not exists in the HashMap.
-* Value getOrDefault(key, defaulValue) - Returns value, if there are matches of key, in other case returns default.
+* Value getOrDefault(key, defaultValue) - Returns value, if there are matches of key, in other case returns default.
 
 > Here '*' - Entry<K, V> - special object implemented of the the java.util.Map.Entry interface, easy way ty accsess to key + value pair. 
 

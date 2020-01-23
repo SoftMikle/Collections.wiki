@@ -52,7 +52,8 @@ As Values could be a lot of nulls and different same objects.
 
 ## Some axamples of code
 
-`       double objectMass = 100;
+        `       
+        double objectMass = 100;
 
         Planet mercury = new Planet("Mercury", 3.303e+23, 2.4397e6);
         Planet venus = new Planet("Venus", 4.869e+24, 6.0518e6);
@@ -70,4 +71,11 @@ As Values could be a lot of nulls and different same objects.
         for (int i = 2; i < 5; i += 2) {
             planet = planets.get(i);
             planetReporter.reportGravityStatus(planet, objectMass);
-        }`
+        }
+
+        Result:
+
+        The weight of the object on the Mercury surface is 370.36260439401343
+        The weight of the object on the Venus surface is 887.2827710252276
+        The weight of the object on the Earth surface is 980.4239265885132
+        `
